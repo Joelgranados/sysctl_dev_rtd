@@ -4,6 +4,7 @@
 Objective Key Results (OKRs)
 ============================
 
+* :ref:`OKRs 2027`
 * :ref:`OKRs 2026`
 * :ref:`OKRs 2025`
 
@@ -11,5 +12,6 @@ Objective Key Results (OKRs)
   Icon meaning:
     *  ✅ DONE
     *  ⏳ TODO
-
+    *  ❌ DROPPED
+    *  ➡️ FORWARDED
 
